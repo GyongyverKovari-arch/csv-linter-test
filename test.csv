@@ -1,3 +1,4 @@
 name,env,status
 app1,dev,true
 app2,prod,false
+app3,test,true
